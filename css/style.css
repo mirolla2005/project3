@@ -1,0 +1,168 @@
+.image{
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+    background-image: url(../images/1600w-0ujmrXVcncU.webp);
+     background-repeat: no-repeat;
+   background-position: center;
+   background-size: cover;
+   margin-right: 10px;
+}
+ .line{
+    height: 80px;
+    width: 1px;
+   margin: 0px 1px;
+} 
+.d-block{
+  height: 86vh;
+}
+.outline:hover{
+  border: 1px solid gold;
+}
+.outline1:hover{
+   border: 1px solid gold;
+}
+.social-icons {
+      position: fixed;
+      top: 30%;
+      right: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      z-index: 9999;
+    }
+    .social-icons a {
+      width: 46px;
+      height: 46px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color:rgb(98, 98, 98); 
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+      font-size: 20px;
+    }
+   .social-icons a:hover { opacity: 0.4;  } 
+
+ .card-body{
+  background-color: rgb(204, 203, 203);
+} 
+.sec3{
+  width: 100%;
+  height: 40vh;
+  background-color: rgb(64, 63, 63);
+}
+.form-floating{
+  height: 25%;
+  width: 98%;
+  margin: auto;
+}
+.bg-image{
+  background-image: url(../images/unhealthy-fast-food-delivery-menu-featuring-assorted-burgers-cheeseburgers-nuggets-french-fries-soda-high-calorie-low-356045884.webp);
+  background-position: center;
+  background-size: cover;
+ background-attachment: fixed;
+  height: 70vh;
+}
+ .card-sec5{
+  position: relative;
+ }
+.card-sec5::after{
+  content: " ";
+  background-color: black;
+position: absolute;
+width: 0;
+height: 0;
+top: 0;
+left: 0;
+opacity: 1;
+}
+.card-sec5:hover::after{
+height: 100%;
+width: 100%;
+opacity: 0.1;
+transition: 1s;
+}
+.card-sec5::before{
+  content: " ";
+  background-color: black;
+position: absolute;
+width: 0;
+height: 0;
+bottom: 0;
+right: 0;
+opacity: 1;
+}
+.card-sec5:hover::before{
+height: 100%;
+width: 100%;
+opacity: 0.1;
+transition: 1s;
+}
+  .card-sec7{
+  border-radius: 30px !important;   
+   background-color: rgba(0,0,0,0.5);
+   height: 450px;
+}  
+.card-sec7:hover{
+  transform: scale(0.9);
+  transition: all 1s;
+}
+  .card-img{
+  border-radius: 30px !important;
+ background-color: rgba(0,0,0,0.5);
+ height: 100%;
+} 
+.card-img-overlay{
+  background-color: rgba(0,0,0,0.5);
+} 
+.card-info{
+ margin-top:270px  ;
+}
+.sec-7-p1{
+   margin-top:200px  ;
+}
+.img-sec-8:hover{
+transform: scale(1.02);
+  transition: all 1s;
+}
+.sec-10{
+  margin-top: 200px;
+}
+hr{
+  margin-top: 100px;
+}
+.sec10-line{
+  width: 100%;
+  height: 1px;
+  background-color:rgb(80, 80, 80);
+  margin-top: 30px;
+}
+.sec-10-image {
+ height: 70px;
+    width: 70px;
+    border-radius: 50%;
+    background-image: url(../images/1600w-0ujmrXVcncU.webp);
+     background-repeat: no-repeat;
+   background-position: center;
+   background-size: cover;
+   margin-right: 10px;
+}
+.sec-10-h4{
+color: rgba(176, 176, 60, 0.305) !important;
+}
+.sec-9-card:hover{
+  transform: scale(1.02);
+  transition: all 0.6s;
+}
+.row-sec-9{
+  height: 400px; /* للكمبيوتر */
+}
+
+@media (max-width: 768px) {
+  .row-sec-9 {
+    height: auto !important; 
+  }
+}
